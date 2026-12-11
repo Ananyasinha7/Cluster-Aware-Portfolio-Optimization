@@ -1,0 +1,59 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging & build artifacts
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+.installed.cfg
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Type checking & linting caches
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter / scratch notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
